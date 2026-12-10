@@ -1,0 +1,22 @@
+# User-supplied representative images
+Redistribution rights and exact model identification not verified. Reactor and capacitor identification provisional; tower may be a rendering. Motor stored but not registered.
+- turbine: STEAM TURBINE.webp
+- generator: SYNCHRONOUS GENERATOR.webp
+- disconnector: ISOLATOR.webp
+- earthing: EARTHING SWITCH.webp
+- capacitor: CAPACITOR BANK.webp
+- reactor: HUNT REACTOR.webp
+- busbar: BUSBAR ASSEMBLY.webp
+- line: TRANSMISSION TOWER.webp
+- cable: POWER CABLE.webp
+- feeder: OUTGOING FEEDER PANEL.webp
+- solar: SOLAR PV MODULE.webp
+- inverter: SOLAR INVERTER.webp
+- bess: BESS.webp
+- pcs: POWER CONVERSION SYSTEM.webp
+- diesel: DIESEL GENERATOR.webp
+- ats: ATS.webp
+- industrial_step_down: INDUSTRIAL STEP DOWN TX.webp
+- industrial_step_up: NDUSTRIAL STEP UP TX.webp
+- grid: SHUNT REACTOR.webp
+- motor: INDUSTRIAL MOTOR.webp

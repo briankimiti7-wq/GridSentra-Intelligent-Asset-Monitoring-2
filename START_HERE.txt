@@ -1,0 +1,12 @@
+GRIDSENTRA UNIFIED — GS-UNIFIED-2026-12-10-R2
+Extract to a NEW folder. Back up your existing data and .env before migrating.
+Do not copy an old .venv. Run SETUP_GRIDSENTRA.bat once, then START_GRIDSENTRA.bat.
+VS Code: open GridSentra_Current.code-workspace, then Terminal > Run Task >
+GridSentra: Run current project. Do not use Run Python File on app.py or launch.py.
+The launcher prints the exact project directory, data directory, release and fresh URL.
+It verifies a unique session token and project path before opening the browser.
+Use the printed URL, not a saved localhost:8520 or :8530 bookmark.
+Close old GridSentra terminals to avoid multiple collectors writing to shared data.
+Existing data is not automatically migrated; preserve .env and data deliberately.
+Professional frontend remains laptop-only; legacy engineering modules are retained.
+See UNIFIED_RELEASE.md and verification/page-audit for known incomplete features.

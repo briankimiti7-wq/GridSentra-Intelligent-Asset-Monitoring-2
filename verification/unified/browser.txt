@@ -1,0 +1,5 @@
+Dashboard rendered
+Equipment details opened
+Generator navigation passed
+Topology save passed
+Industrial rendered

@@ -1,0 +1,11 @@
+Operations Centre placeholder: False
+Asset Management placeholder: False
+Condition Monitoring placeholder: False
+Generation & Transmission Switchyard placeholder: False
+Predictive Maintenance placeholder: True
+Maintenance Management System placeholder: False
+Alarm & Event Management placeholder: False
+Engineering Reports placeholder: False
+System Administration placeholder: False
+Ask GridSentra placeholder: True
+JS errors: []

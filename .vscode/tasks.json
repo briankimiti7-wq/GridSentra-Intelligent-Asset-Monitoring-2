@@ -1,0 +1,1 @@
+{"version":"2.0.0","tasks":[{"label":"GridSentra: Run current project","type":"process","command":"cmd.exe","args":["/d","/c","START_GRIDSENTRA.bat"],"options":{"cwd":"${workspaceFolder}"},"problemMatcher":[],"presentation":{"reveal":"always","panel":"dedicated"}}]}

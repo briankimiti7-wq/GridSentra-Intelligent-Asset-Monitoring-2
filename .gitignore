@@ -1,0 +1,35 @@
+
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Confidential configuration
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+*.db-wal
+*.db-shm
+
+# Logs and temporary files
+*.log
+.pytest_cache/
+.cache/
+backups/
+
+# Frontend dependencies
+node_modules/
+
+# Archives
+*.zip
+
+# Operating system files
+Thumbs.db
+.DS_Store

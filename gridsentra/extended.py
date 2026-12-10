@@ -1,0 +1,5 @@
+EXTRA={'turbine':('Turbine','speed','Rotational speed','rpm',3000),'generator':('Generator','winding_temp','Winding temperature','°C',75),'busbar':('Busbar','temperature','Joint temperature','°C',40),'line':('Transmission line','current','Line current','A',300),'disconnector':('Disconnector','temperature','Contact temperature','°C',35),'earthing':('Earthing switch','temperature','Contact temperature','°C',30),'capacitor':('Capacitor bank','current','Bank current','A',100),'reactor':('Shunt reactor','temperature','Winding temperature','°C',65),'cable':('Power cable','temperature','Cable temperature','°C',40),'feeder':('Feeder','current','Feeder current','A',100)}
+
+EXTRA.update({'solar':('Solar PV','dc_power','DC power','kW',6800),'inverter':('Power inverter','ac_power','AC power','kW',6500),'bess':('Battery energy storage','soc','State of charge','%',65),'grid':('Utility grid connection','voltage','Line voltage','kV',33)})
+
+EXTRA.update({'diesel':('Standby diesel generator','power','Active power','kW',0),'ats':('Automatic transfer switch','temperature','Contact temperature','°C',35)})

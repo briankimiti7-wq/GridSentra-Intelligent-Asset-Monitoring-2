@@ -1,0 +1,4 @@
+KENGEN 10 equipment routes passed
+KENGEN four report exports passed
+INDUSTRIAL 22 equipment routes passed
+INDUSTRIAL four report exports passed
